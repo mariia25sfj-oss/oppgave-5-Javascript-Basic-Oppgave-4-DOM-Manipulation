@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Movie Picker</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="app">
+
+    <h1>🎬 Movie Picker</h1>
+    <p class="subtitle">Choose a genre and discover something to watch</p>
+
+    <div class="controls">
+        <select id="genre">
+            <option value="action">🔥 Action</option>
+            <option value="comedy">😂 Comedy</option>
+            <option value="fantasy">🧙 Fantasy</option>
+        </select>
+
+        <button id="pickBtn">Pick Movie</button>
+        <button id="clearBtn" class="secondary">Clear List</button>
+    </div>
+
+    <h2>Result</h2>
+    <div id="result"></div>
+
+    <h2>Watch Later</h2>
+    <div id="watchlist" class="grid"></div>
+    <p id="emptyMsg">Your watchlist is empty</p>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

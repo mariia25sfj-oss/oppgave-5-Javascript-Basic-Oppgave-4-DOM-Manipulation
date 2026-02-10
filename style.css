@@ -1,0 +1,102 @@
+body {
+    margin: 0;
+    font-family: system-ui, Arial;
+    background: linear-gradient(135deg, #141e30, #243b55);
+    color: white;
+    min-height: 100vh;
+}
+
+.app {
+    max-width: 700px;
+    margin: auto;
+    padding: 40px 20px;
+    text-align: center;
+}
+
+h1 {
+    font-size: 42px;
+    margin-bottom: 5px;
+}
+
+.subtitle {
+    opacity: 0.7;
+    margin-bottom: 30px;
+}
+
+.controls {
+    display: flex;
+    gap: 10px;
+    justify-content: center;
+    margin-bottom: 30px;
+    flex-wrap: wrap;
+}
+
+select, button {
+    padding: 12px 18px;
+    border-radius: 10px;
+    border: none;
+    font-size: 16px;
+}
+
+select {
+    background: #ffffff15;
+    color: white;
+    backdrop-filter: blur(6px);
+}
+
+button {
+    background: #ff4757;
+    color: white;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+button:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 8px 20px rgba(0,0,0,0.3);
+}
+
+.secondary {
+    background: #57606f;
+}
+
+.movie-card {
+    background: rgba(255,255,255,0.08);
+    backdrop-filter: blur(8px);
+    padding: 18px;
+    border-radius: 14px;
+    margin: 10px auto;
+    width: 260px;
+    animation: fadeIn 0.25s ease;
+}
+
+.movie-card h3 {
+    margin: 0 0 10px 0;
+}
+
+.movie-card button {
+    background: #2ed573;
+    font-size: 14px;
+    padding: 8px 12px;
+}
+
+.remove-btn {
+    background: #ff6b81 !important;
+    margin-top: 8px;
+}
+
+.grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(200px,1fr));
+    gap: 15px;
+    margin-top: 15px;
+}
+
+#emptyMsg {
+    opacity: 0.6;
+}
+
+@keyframes fadeIn {
+    from {opacity:0; transform: translateY(10px);}
+    to {opacity:1; transform: translateY(0);}
+}
